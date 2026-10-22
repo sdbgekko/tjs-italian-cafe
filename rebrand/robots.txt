@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /kim/
+Disallow: /kim-social/
+Disallow: /kim-listings/
+Disallow: /test/
+Disallow: /v2/
+Disallow: /avapizzakit/
+
+Sitemap: https://tjsitaliancafe.com/sitemap.xml
