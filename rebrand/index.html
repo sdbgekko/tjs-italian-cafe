@@ -468,7 +468,7 @@ src="https://www.facebook.com/tr?id=1988533432098166&ev=PageView&noscript=1"
   document.getElementById('tjs-weekend-invite-later').addEventListener('click', function(e){ e.preventDefault(); close(); });
   ov.addEventListener('click', function(e){ if (e.target === ov) close(); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
-  document.getElementById('tjs-weekend-invite').querySelector('a[href="menu/#g3"]').addEventListener('click', function(){ try { sessionStorage.setItem('tjsBrunchPopSeen','1'); } catch(e) {} });
+  document.getElementById('tjs-weekend-invite').querySelector('a[href="menu/#g3"]').addEventListener('click', function(){ close(); });
 })();
 </script>
 </body>
