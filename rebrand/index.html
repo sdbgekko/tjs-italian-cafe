@@ -69,7 +69,7 @@
   /* ---- top nav ---- */
   .nav-over { position: absolute; top: 0; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px clamp(18px, 5vw, 56px); }
   .brand { display: flex; flex-direction: column; line-height: 1; }
-  .brand .b1 { font-family: 'Marcellus', serif; font-size: 34px; color: #FBF8F1; letter-spacing: 2px; }
+  .brand .b1 { font-family: 'Marcellus', serif; font-size: clamp(23px, 4.4vw, 32px); color: #FBF8F1; letter-spacing: 2px; white-space: nowrap; }
   .brand .b2 { font-size: 10px; letter-spacing: 4.5px; color: #E3C97F; margin-top: 6px; }
   .nav-links { display: flex; align-items: center; gap: clamp(16px, 3vw, 36px); }
   .nav-call { font-size: 13px; letter-spacing: 2.5px; padding: 14px 28px; }
@@ -185,7 +185,7 @@
   .holly { display: block; width: 150px; height: 53px; margin: 18px auto; filter: drop-shadow(0 2px 3px rgba(20,36,47,0.35)); }
   .holly-lg { width: 184px; height: 64px; }
   .holly-title { width: 146px; height: 51px; margin: 6px auto 20px; }
-  .holly-hero { margin: 0 auto 20px; }
+  .holly-brand { width: 124px; height: 44px; margin: 13px auto 0; }
   .holly-dark { filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5)) drop-shadow(0 0 10px rgba(227,201,127,0.22)); }
 </style>
 <!-- Meta Pixel Code -->
@@ -212,8 +212,9 @@ src="https://www.facebook.com/tr?id=1988533432098166&ev=PageView&noscript=1"
 <!-- ============ NAV (over hero) ============ -->
 <div class="nav-over">
   <div class="brand">
-    <span class="b1">TJ&rsquo;S</span>
-    <span class="b2">ITALIAN CAF&Eacute; &middot; EST. 1989</span>
+    <span class="b1">TJ&rsquo;S ITALIAN CAF&Eacute;</span>
+    <span class="b2">SINCE 1989</span>
+    <svg class="holly holly-brand holly-dark" aria-hidden="true"><use href="#tjs-holly"/></svg>
   </div>
   <div class="nav-links">
     <a href="#story" class="nav-link">OUR STORY</a>
@@ -251,7 +252,6 @@ src="https://www.facebook.com/tr?id=1988533432098166&ev=PageView&noscript=1"
   <div class="img-fill hero-img" style="background-image: url('assets/hero-meatballs.webp');"></div>
   <div class="hero-shade"></div>
   <div class="hero-content">
-    <svg class="holly holly-hero holly-dark" aria-hidden="true"><use href="#tjs-holly"/></svg>
     <div class="hero-kicker">KIM &amp; TJ&rsquo;S &middot; INDIAN ROCKS BEACH &middot; ONE BLOCK FROM THE SAND</div>
     <h1>Where Indian Rocks Beach has had dinner since 1989</h1>
     <p class="hero-sub">Hundred-year-old family recipes, fresh-off-the-docks Gulf seafood, brick-oven pizza, and the meatballs people cross the bridge for. Come as you are &mdash; sandy feet and all.</p>
