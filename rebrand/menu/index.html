@@ -46,7 +46,7 @@
   body { margin: 0; background: #FBF8F1; color: #1C2B36; font-family: 'Jost', sans-serif; }
   ::selection { background: #BE9A4E; color: #FBF8F1; }
   .head { background: #14242F; padding: 34px 24px 30px; text-align: center; }
-  .head .brand { font-family: 'Marcellus', serif; font-size: 34px; color: #FBF8F1; letter-spacing: 2px; }
+  .head .brand { font-family: 'Marcellus', serif; font-size: clamp(25px, 6.6vw, 34px); color: #FBF8F1; letter-spacing: 2px; }
   .head .sub { font-size: 10px; letter-spacing: 4.5px; color: #E3C97F; margin-top: 7px; }
   .head a.back { display: inline-block; margin-top: 18px; color: #E3C97F; text-decoration: none; font-size: 12px; letter-spacing: 3px; border-bottom: 1px solid rgba(227,201,127,0.5); padding-bottom: 3px; }
   .tabs { position: sticky; top: 0; z-index: 10; background: rgba(20,36,47,0.97); padding: 16px 10px; display: flex; justify-content: center; gap: 18px 52px; flex-wrap: wrap; }
@@ -89,8 +89,8 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="tjsHollyLeaf" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#5FA86B"/><stop offset="0.45" stop-color="#2F7343"/><stop offset="1" stop-color="#17432A"/></linearGradient><radialGradient id="tjsHollyBerry" cx="0.35" cy="0.3" r="0.78"><stop offset="0" stop-color="#FF8E7A"/><stop offset="0.35" stop-color="#D8392B"/><stop offset="1" stop-color="#7E1410"/></radialGradient><g id="tjsHollyLeafShape"><path transform="translate(-2,-22)" d="M100,22 Q84,19 82,6 Q74,15 58,3 Q50,13 34,5 Q26,14 12,10 Q4,15 2,22 Q4,29 12,34 Q26,30 34,39 Q50,31 58,41 Q74,29 82,38 Q84,25 100,22 Z" fill="url(#tjsHollyLeaf)" stroke="#123A22" stroke-width="1.2" stroke-linejoin="round"/><path transform="translate(-2,-22)" d="M5,22 Q50,19 96,22" fill="none" stroke="rgba(255,255,255,0.38)" stroke-width="1.6" stroke-linecap="round"/><path transform="translate(-2,-22)" d="M28,21 L20,13 M48,20 L41,12 M68,20 L62,12 M28,23 L21,31 M48,24 L42,32 M68,24 L62,32" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.1" stroke-linecap="round"/></g></defs><symbol id="tjs-holly" viewBox="0 0 240 84"><use href="#tjsHollyLeafShape" transform="translate(124,56) rotate(-20)"/><use href="#tjsHollyLeafShape" transform="translate(116,56) rotate(200)"/><g stroke="#5E0F0C" stroke-width="1.1"><circle cx="120" cy="37" r="10.5" fill="url(#tjsHollyBerry)"/><circle cx="108" cy="51" r="9.5" fill="url(#tjsHollyBerry)"/><circle cx="132" cy="51" r="9.5" fill="url(#tjsHollyBerry)"/></g><g fill="rgba(255,255,255,0.72)"><ellipse cx="116" cy="32.5" rx="3" ry="2.1" transform="rotate(-25 116 32.5)"/><ellipse cx="104.5" cy="47" rx="2.6" ry="1.8" transform="rotate(-25 104.5 47)"/><ellipse cx="128.5" cy="47" rx="2.6" ry="1.8" transform="rotate(-25 128.5 47)"/></g></symbol></svg>
 <div class="head">
-  <div class="brand">TJ&rsquo;S</div>
-  <div class="sub">ITALIAN CAF&Eacute; &middot; SINCE 1989 &middot; THE MENU</div>
+  <div class="brand">TJ&rsquo;S ITALIAN CAF&Eacute;</div>
+  <div class="sub">SINCE 1989</div>
   <svg class="holly holly-lg holly-dark" aria-hidden="true"><use href="#tjs-holly"/></svg>
   <a class="back" href="../">&larr; BACK TO MAIN PAGE</a>
 </div>
