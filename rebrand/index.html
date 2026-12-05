@@ -151,12 +151,14 @@
     .footer-grid { grid-template-columns: 1fr; gap: 36px; }
   }
   @media (max-width: 760px) {
-    .nav-over { flex-direction: column; align-items: center; gap: 14px; padding-top: 18px; text-align: center; }
+    /* phones: take the nav out of the overlay layer entirely so the brand block
+       and the hero wording can never land on top of each other */
+    .nav-over { position: relative; background: #14242F; flex-direction: column; align-items: center; gap: 16px; padding-top: 20px; padding-bottom: 20px; text-align: center; }
+    .hero { height: auto; min-height: 0; }
+    .hero-content { position: relative; padding-top: clamp(40px, 9vh, 70px); padding-bottom: clamp(40px, 9vh, 70px); }
     .nav-links { flex-wrap: wrap; justify-content: center; gap: 14px 20px; }
     .nav-call { padding: 12px 22px; }
     .sticky-links .nav-link { display: none; }   /* sticky bar: brand + call only on phones */
-    .hero { height: 100svh; min-height: 520px; }
-    .hero-content { padding-bottom: 34px; }
     .hero-ctas { flex-direction: column; width: 100%; max-width: 360px; margin-top: clamp(28px, 7vh, 64px); }
     .hero-ctas a { text-align: center; }
     .credo { gap: 12px 28px; padding-top: 20px; padding-bottom: 20px; }
