@@ -156,7 +156,8 @@
     .nav-over { position: relative; background: #14242F; flex-direction: column; align-items: center; gap: 16px; padding-top: 20px; padding-bottom: 20px; text-align: center; }
     .hero { height: auto; min-height: 0; }
     .hero-content { position: relative; padding-top: clamp(40px, 9vh, 70px); padding-bottom: clamp(40px, 9vh, 70px); }
-    .nav-links { flex-wrap: wrap; justify-content: center; gap: 14px 20px; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 12px 22px; }
+    .nav-over a.nav-call { display: none; }   /* the hidden CALL button was still taking a slot and pushing VISIT onto its own line */
     .nav-call { padding: 12px 22px; }
     .sticky-links .nav-link { display: none; }   /* sticky bar: brand + call only on phones */
     .hero-ctas { flex-direction: column; width: 100%; max-width: 360px; margin-top: clamp(28px, 7vh, 64px); }
